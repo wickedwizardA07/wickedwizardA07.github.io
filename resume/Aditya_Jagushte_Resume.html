@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Aditya Jagushte — Resume</title>
+  <style>
+    @page { size: A4; margin: 12mm 14mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; color: #111; font-size: 10pt; line-height: 1.38; background: #fff; }
+    .header { text-align: center; border-bottom: 1.5px solid #111; padding-bottom: 6px; margin-bottom: 8px; }
+    .header h1 { font-size: 20pt; letter-spacing: 0.04em; }
+    .header .role { font-size: 10.5pt; color: #333; margin: 2px 0 4px; }
+    .contact { font-size: 9pt; color: #222; }
+    h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: 0.06em; border-bottom: 1px solid #888; padding-bottom: 2px; margin: 9px 0 5px; }
+    .edu-row { display: flex; justify-content: space-between; font-weight: 600; }
+    .sub-line { color: #222; margin-bottom: 3px; }
+    .skills p { margin-bottom: 3px; }
+    .proj { margin-bottom: 7px; }
+    .proj-title { font-weight: 700; }
+    .proj-tech { font-size: 9pt; color: #333; font-style: italic; margin-bottom: 2px; }
+    ul { padding-left: 16px; }
+    li { margin-bottom: 2px; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>ADITYA JAGUSHTE</h1>
+    <div class="role">Mechanical &amp; Automotive Embedded Systems Engineer</div>
+    <div class="contact">+91-9860283417 &nbsp;|&nbsp; aditya.jagushte24@pccoepune.org &nbsp;|&nbsp; Pimpri Chinchwad, Pune</div>
+  </div>
+
+  <h2>Profile Summary</h2>
+  <p>
+    Third-Year Mechanical Engineering student at PCCoE Pune (CGPA 8.82, Sem V SGPA 9.25) with hands-on experience in automotive electronics, CAN Bus / OBD-II diagnostics, ESP32 embedded systems, and robotics. Filed a patent application in automotive fuel-cost intelligence (EDIS) and built full-stack engineering tools for energy modeling and industrial calculations.
+  </p>
+
+  <h2>Education</h2>
+  <div class="edu-row">
+    <span>Pimpri Chinchwad College of Engineering (PCCoE), Pune</span>
+    <span>2024 – 2028</span>
+  </div>
+  <div class="sub-line">
+    B.Tech in Mechanical Engineering — Third Year (TY BTech) &nbsp;|&nbsp; <strong>Sem V SGPA: 9.25</strong> &nbsp;|&nbsp; <strong>CGPA: 8.82</strong> (100 Credits)
+  </div>
+  <div class="sub-line">HSC: 73.17% — Rizvi College of Arts, Commerce &amp; Science (2022–23) &nbsp;|&nbsp; SSC: 92.80% — New English High School (2020–21)</div>
+
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <p><strong>Embedded &amp; Automotive:</strong> ESP32 (TWAI/CAN), Arduino, CAN Bus (MCP2515, TJA1051T/3), OBD-II / UDS, PZEM-004T, SPI/OLED Displays (LVGL), DRV8833 Motor Drivers</p>
+    <p><strong>Software &amp; Protocols:</strong> Python, Kotlin / Android Compose, Wear OS, Node.js, HTML/CSS/JS, WebSocket, ESP-NOW, Bluetooth, Firebase, SQLite</p>
+    <p><strong>CAD &amp; Engineering Tools:</strong> SolidWorks, CATIA V5, AutoCAD, 3D Printing, Froude Scaling, LaTeX, VS Code, Android Studio</p>
+  </div>
+
+  <h2>Automotive &amp; Embedded Projects</h2>
+  <div class="proj">
+    <div class="proj-title">EDIS — Eco-Driving Intelligent System (Filed Patent Application &amp; MK1 Prototype)</div>
+    <div class="proj-tech">Technologies: ESP32-D0WD-V3, OBD-II, CAN Bus, 3.5" ILI9488 SPI, LVGL 9.5.0, CATIA V5, 3D Printing</div>
+    <ul>
+      <li>Filed a patent application for modular automotive fuel-cost intelligence and real-time driver feedback over CAN Bus.</li>
+      <li>Built standalone MK1 hardware running a 100 ms deterministic integration cycle with Schmitt-trigger harsh acceleration/braking detection in a custom CATIA V5 3D-printed enclosure.</li>
+    </ul>
+  </div>
+
+  <div class="proj">
+    <div class="proj-title">Creta CAN Analytics (2024 Hyundai Creta 1.5L CRDi)</div>
+    <div class="proj-tech">Technologies: ESP32 TWAI, TJA1051T/3, Android Kotlin, Wear OS, SAE J1979</div>
+    <ul>
+      <li>Engineered a zero-wire-cut plug-and-play OBD-II adapter streaming live engine telemetry to an Android smartphone and Galaxy Watch companion.</li>
+    </ul>
+  </div>
+
+  <div class="proj">
+    <div class="proj-title">2011 Hyundai i20 CAN Sniffer &amp; Diagnostic Toolkit</div>
+    <div class="proj-tech">Technologies: NodeMCU ESP-32S, Adafruit CAN Pal, Python, UDS (0x700–0x7DF)</div>
+    <ul>
+      <li>Built a 500 kbps passive CAN sniffer and UDS scanner over 921600 baud USB Serial; captured 702 full OBD-II sweeps across a 2 km road test (21.5 MB telemetry).</li>
+    </ul>
+  </div>
+
+  <h2>IoT, Robotics &amp; Engineering Software Projects</h2>
+  <div class="proj">
+    <div class="proj-title">VoltiWatt — Smart Campus Digital Twin &amp; IoT Energy Management</div>
+    <div class="proj-tech">Technologies: ESP32, PZEM-004T v3.0, Python, HTML/CSS/JS, MSEDCL Tariff Modeling</div>
+    <ul>
+      <li>Designed a 2-channel relay &amp; AC sub-metering testbed for a 915 W classroom load (9 fans + 12 LEDs) with an interactive 3D building, floor, and classroom web twin.</li>
+    </ul>
+  </div>
+
+  <div class="proj">
+    <div class="proj-title">AWD JCB Robotic Rig &amp; Buoyancy Submarine (Joint Hardware Builds)</div>
+    <div class="proj-tech">Technologies: ESP32, WebSocket, DRV8833, 12V Syringe Hydraulics, 120 mL Motorized Ballast, 3D Printing</div>
+    <ul>
+      <li>Applied Froude similarity scaling and geared 12V syringe hydraulics for a 3D-printed AWD excavator controlled over browser WebSocket.</li>
+      <li>Built a twin-bottle underwater platform achieving neutral buoyancy via 12 × 10 mL (120 mL) motorized syringes and 450 g trim.</li>
+    </ul>
+  </div>
+
+  <div class="proj">
+    <div class="proj-title">STOPAQ Corrosion Prevention Portal &amp; LaTeX Document Studio</div>
+    <div class="proj-tech">Technologies: Python, Node.js, Nginx, LaTeX, HTML/CSS/JS</div>
+    <ul>
+      <li>Developed an industrial corrosion prevention calculator/portal for Henkel STOPAQ and a local Node.js LaTeX template studio for academic PDF generation.</li>
+    </ul>
+  </div>
+
+  <div class="proj">
+    <div class="proj-title">Mechanical CAD &amp; Team Projects: V6 Engine Assembly · Team Maverick (NIDAR VTOL/Hexacopter) · Mess Finder</div>
+    <ul>
+      <li>Modeled full V6 engine assembly and aerodynamic UAV structures in SolidWorks; built a Firebase-backed student Mess Finder web app.</li>
+    </ul>
+  </div>
+</body>
+</html>
